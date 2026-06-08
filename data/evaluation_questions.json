@@ -1,0 +1,26 @@
+[
+  {
+    "question": "O que e um DataFrame no Pandas?",
+    "expected_topic": "DataFrame do Pandas"
+  },
+  {
+    "question": "Para que serve o bloco finally?",
+    "expected_topic": "Bloco finally em Python"
+  },
+  {
+    "question": "O que e engenharia social?",
+    "expected_topic": "Engenharia social"
+  },
+  {
+    "question": "Qual a diferenca entre precision e recall?",
+    "expected_topic": "Metricas de avaliacao de modelos"
+  },
+  {
+    "question": "O que e DevSecOps?",
+    "expected_topic": "DevSecOps"
+  },
+  {
+    "question": "Como plantar bananeira?",
+    "expected_topic": "Sem resposta suficiente"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "python_try_except",
+    "topic": "Tratamento de excecoes em Python",
+    "keywords": ["try", "except", "excecao", "erro", "traceback", "python"],
+    "answer": "Em Python, o bloco try executa um codigo que pode gerar erro. Se uma excecao ocorrer e houver um except correspondente, o except trata o problema e o programa pode continuar sem exibir traceback automaticamente."
+  },
+  {
+    "id": "python_finally",
+    "topic": "Bloco finally em Python",
+    "keywords": ["finally", "try", "except", "excecao", "sempre", "executado"],
+    "answer": "O bloco finally e executado ao final do tratamento, mesmo se ocorrer uma excecao. Ele costuma ser usado para liberar recursos, fechar arquivos ou encerrar conexoes."
+  },
+  {
+    "id": "python_raise",
+    "topic": "Uso do raise em Python",
+    "keywords": ["raise", "validacao", "erro", "excecao", "regra"],
+    "answer": "O comando raise permite gerar uma excecao de forma intencional. Ele e util para garantir regras de validacao, por exemplo quando um dado obrigatorio esta ausente ou invalido."
+  },
+  {
+    "id": "logging",
+    "topic": "Logging em Python",
+    "keywords": ["logging", "debug", "info", "warning", "error", "log"],
+    "answer": "O logging registra mensagens sobre a execucao do programa. Com logging.basicConfig(level=logging.DEBUG), mensagens de DEBUG para cima podem ser registradas, incluindo INFO, WARNING, ERROR e CRITICAL."
+  },
+  {
+    "id": "pandas_dataframe",
+    "topic": "DataFrame do Pandas",
+    "keywords": ["pandas", "dataframe", "coluna", "tabela", "excel", "csv"],
+    "answer": "Um DataFrame do Pandas e uma estrutura semelhante a uma tabela de banco de dados ou planilha Excel. Cada coluna representa um tipo de informacao e pode ter um tipo de dado diferente."
+  },
+  {
+    "id": "pandas_missing_values",
+    "topic": "Valores ausentes no Pandas",
+    "keywords": ["nan", "isnull", "fillna", "dropna", "ausente", "faltante"],
+    "answer": "No Pandas, campos vazios geralmente aparecem como NaN. df.isnull() retorna uma tabela booleana indicando True para valores ausentes. fillna() preenche valores ausentes e dropna() remove linhas ou colunas com valores ausentes."
+  },
+  {
+    "id": "numpy_array",
+    "topic": "Array NumPy",
+    "keywords": ["numpy", "array", "indice", "primeiro", "multiplicar"],
+    "answer": "Arrays NumPy usam indice iniciado em zero. O primeiro elemento e acessado com array[0]. Ao multiplicar um array por 2, cada elemento e multiplicado, gerando um novo array."
+  },
+  {
+    "id": "visualizacao_dados",
+    "topic": "Visualizacao de dados",
+    "keywords": ["grafico", "matplotlib", "plotly", "barras", "dispersao", "histograma"],
+    "answer": "Graficos ajudam a entender dados. Grafico de barras compara categorias, dispersao analisa relacao entre variaveis quantitativas, histograma mostra distribuicao em intervalos e Plotly permite graficos interativos."
+  },
+  {
+    "id": "clean_code",
+    "topic": "Clean Code em projetos de dados",
+    "keywords": ["clean", "code", "funcao", "nomes", "legibilidade", "manutencao"],
+    "answer": "Clean Code busca criar codigo facil de entender e manter. Em projetos de dados, isso inclui nomes descritivos, funcoes pequenas, responsabilidades claras e organizacao por etapas do pipeline."
+  },
+  {
+    "id": "metricas_modelos",
+    "topic": "Metricas de avaliacao de modelos",
+    "keywords": ["metricas", "mse", "rmse", "recall", "precision", "regressao", "classificacao"],
+    "answer": "Em modelos de regressao, MSE penaliza grandes erros e RMSE fica na mesma unidade da variavel resposta. Em classificacao, recall foca nos positivos reais encontrados, enquanto precision foca nas previsoes positivas corretas."
+  },
+  {
+    "id": "seguranca_hacker_cracker",
+    "topic": "Hacker e cracker",
+    "keywords": ["hacker", "cracker", "black", "white", "grey", "seguranca"],
+    "answer": "Hacker e alguem que usa conhecimento e tecnologia para resolver problemas. Cracker usa conhecimento e tecnologia para comprometer sistemas com fins maliciosos. Black hat, white hat e grey hat sao classificacoes comuns."
+  },
+  {
+    "id": "engenharia_social",
+    "topic": "Engenharia social",
+    "keywords": ["engenharia", "social", "phishing", "baiting", "scareware", "senha"],
+    "answer": "Engenharia social e uma tecnica de manipulacao para induzir pessoas a fornecer dados confidenciais, abrir links maliciosos ou executar acoes inseguras. Compartilhar senhas por telefone ou mensagem nunca e uma boa pratica."
+  },
+  {
+    "id": "osint",
+    "topic": "OSINT",
+    "keywords": ["osint", "fontes", "abertas", "google", "metadados", "hacking"],
+    "answer": "OSINT e a busca de informacoes usando fontes abertas, como sites, buscadores e documentos publicos. Google Hacking usa operadores e strings especiais para refinar buscas. Metadados sao dados que descrevem outros dados ou arquivos."
+  },
+  {
+    "id": "devsecops",
+    "topic": "DevSecOps",
+    "keywords": ["devsecops", "seguranca", "conformidade", "pipeline", "fases", "deploy"],
+    "answer": "DevSecOps e uma abordagem que incorpora seguranca desde o inicio do desenvolvimento. As fases comuns sao planejamento, desenvolvimento, testes, implantacao e operacoes, com seguranca e conformidade ao longo do processo."
+  },
+  {
+    "id": "sistema_operacional",
+    "topic": "Sistema operacional, kernel e shell",
+    "keywords": ["sistema", "operacional", "kernel", "shell", "hardware"],
+    "answer": "Sistema operacional faz a interface entre usuario, aplicacoes e hardware. O kernel e o componente central que gerencia processos, memoria, chamadas de sistema e I/O. Shell e a interface de comando para interagir com o sistema."
+  }
+]
